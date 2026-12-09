@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — the one milestone (not yet tested in Logic)
+## 0.1.0 — the one milestone (tested in Logic on both Macs 2026-12-08: works)
 
 - Four band-limited sawtooth oscillators per voice, oscillator 1 with four Sub Modes (ramp; falling saw, square or
   auto-PWM pulse one octave down), Detune on 2 to 4.
@@ -16,3 +16,5 @@
 - The complete control list (46 controls) is fixed from this version: `check/golden/layout-0.1.0.txt`. A project saved
   by 0.1.0 is stored in `check/golden/state-0.1.0.xml` and restored by every later version's check.
 - Engine self-test, plugin-layer check (`SwarmulatorCheck`), auval and pluginval (both can fail the build).
+- Tested in Logic on the M4 Mac mini and the Intel Mac: everything in the test list works. Details in the README's
+  Test results.

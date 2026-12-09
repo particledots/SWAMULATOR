@@ -4,7 +4,7 @@ An original AU instrument (also built as VST3) for Logic Pro: four analog-style 
 mixer. Inspired by the Instruō saïch. It is not a copy, contains no Instruō code or artwork, and is not affiliated with
 Instruō. The module's manual and quick start guide were used only to understand what the controls do.
 
-Status: **version 0.1.0, built and checked automatically, not yet tested in Logic.**
+Status: **finished (version 0.1.0).** Tested in Logic on both Macs and works.
 
 (The repository is called SWAMULATOR, without the second R. The plugin is called SWARMULATOR.)
 
@@ -219,4 +219,13 @@ One milestone (0.1.0) with everything above, including the factory presets. Test
 
 ## Test results
 
-None yet.
+**0.1.0, 2026-12-08: works.** Tested in Logic on both Macs (M4 Mac mini and the Intel Mac), build of commit 187f26a
+(Actions run 48230155990). Reported working:
+
+1. Install, opening the plugin and playing.
+2. One note and a chord, with the note names and level bars.
+3. Sweeping Mix Scan, all seven mix profiles, Offset steps and the four Sub Modes: no clicks.
+4. Chord mode (one held note per oscillator), Super-saw, and Diatonic chords.
+5. The presets: all of them.
+6. Side chain patched into FM.
+7. Quality 8x heavy and back with a chord held; Zoom; save, close and reopen.
